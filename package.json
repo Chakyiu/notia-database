@@ -1,0 +1,15 @@
+{
+  "name": "notia-database",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shows a folder of notes as a table or a board.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --import ./test/support/register.mjs --test \"test/*.test.js\"",
+    "typecheck": "tsc -p jsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

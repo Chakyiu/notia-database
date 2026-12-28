@@ -1,0 +1,8 @@
+{
+  "id": "database",
+  "name": "Database",
+  "version": "0.1.0",
+  "author": "Notia",
+  "description": "Shows a folder of notes as a table or a board. Each row is a Markdown note, and properties live in its frontmatter.",
+  "main": "main.js"
+}
